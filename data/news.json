@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "edition": "Redaktionsprobe GUTE SEITEN",
+  "editionDate": "2026-12-22",
+  "status": "test-pilot",
+  "notice": "Redaktionelle Testausgabe. Ausschließlich für das separate Testrepository freigegeben; keine Freigabe zur Übernahme in die eigentliche Webseite.",
+  "articles": [
+    {
+      "id": "gs-2026-12-11-seligenstadt-sicherheitsberatung",
+      "region": "Gemeinde",
+      "location": "Seligenstadt/Froschhausen",
+      "category": "Ehrenamt und soziales Engagement",
+      "eventDate": null,
+      "sourcePublished": "2026-12-11",
+      "title": "Mehr Hilfe gegen Betrug: Seligenstadt verstärkt sein Beratungsteam",
+      "summary": "Ein weiterer ausgebildeter Ehrenamtlicher unterstützt ältere Menschen bei Fragen zur persönlichen Sicherheit.",
+      "body": "In Seligenstadt gibt es nun acht ehrenamtliche Sicherheitsberatende für ältere Menschen. Daniel Bönig hat die Ausbildung abgeschlossen und verstärkt das bestehende Team. Bei den Beratungen geht es unter anderem darum, Betrugsversuche frühzeitig zu erkennen und das eigene Zuhause sicherer zu gestalten. Die Stadt bietet regelmäßig Sprechstunden im alten Rathaus in Froschhausen an. Das zusätzliche ehrenamtliche Engagement erweitert das Angebot, belegt aber noch keine messbare Veränderung der Kriminalitätszahlen.",
+      "sources": [
+        {
+          "name": "Stadt Seligenstadt",
+          "url": "https://www.seligenstadt.de/rathaus-und-politik/aktuelles/pressemitteilungen/12-2026/weiterer-ehrenamtlicher-sicherheitsberater-fuer-aeltere-menschen-in-seligenstadt-ausgebildet/",
+          "type": "Primärquelle"
+        },
+        {
+          "name": "Seligenstadt Kompakt",
+          "url": "https://seligenstadt-kompakt.de/rathaus-politik/daniel-boenig-sicherheitsberater-seligenstadt/",
+          "type": "Ergänzende Berichterstattung"
+        }
+      ],
+      "checkedAt": "2026-12-22",
+      "editorialStatus": "pilot",
+      "publishedAt": null,
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-08-elbertsaue-foerderbescheid",
+      "region": "Bundesland",
+      "location": "Gelnhausen, Hessen",
+      "category": "Umwelt und Natur",
+      "eventDate": "2026-12-08",
+      "sourcePublished": "2026-12-08",
+      "title": "Neue Unterstützung für die Feuchtlebensräume an der Kinzig",
+      "summary": "Eine bewilligte Förderung ermöglicht weitere Naturschutzmaßnahmen in der rund 34 Hektar großen Elbertsaue.",
+      "body": "Das Regierungspräsidium Darmstadt hat der Gesellschaft für Naturschutz und Auenentwicklung am 8. Dezember einen Förderbescheid über 64.200 Euro übergeben. In der Elbertsaue bei Gelnhausen sollen Gehölze zurückgenommen und drei zeitweise wasserführende Senken geschaffen werden. Davon sollen unter anderem Wiesenvögel und Amphibien profitieren. Die Arbeiten knüpfen an ein 2025 begonnenes Projekt an. Bewilligt ist die Unterstützung; ob sich die Bestände der Tierarten durch die neuen Maßnahmen erholen, muss sich erst zeigen.",
+      "sources": [
+        {
+          "name": "Regierungspräsidium Darmstadt",
+          "url": "https://rp-darmstadt.hessen.de/presse/64200-euro-fuer-den-naturschutz-in-der-elbertsaue-bei-gelnhausen",
+          "type": "Primärquelle"
+        },
+        {
+          "name": "Gesellschaft für Naturschutz und Auenentwicklung – Projektseite",
+          "url": "https://www.gna-aue.de/projekte-vorhaben/elbertsaue/",
+          "type": "Projektträger"
+        }
+      ],
+      "checkedAt": "2026-12-22",
+      "editorialStatus": "pilot",
+      "publishedAt": null,
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-04-de-strom-q3",
+      "region": "Deutschland",
+      "location": "Deutschland",
+      "category": "Umwelt und Natur",
+      "eventDate": null,
+      "sourcePublished": "2026-12-04",
+      "title": "Wind und Sonne treiben erneuerbare Stromerzeugung an",
+      "summary": "Im dritten Quartal 2026 erreichten erneuerbare Energiequellen einen neuen Höchstanteil für diesen Jahresabschnitt.",
+      "body": "Nach vorläufigen Daten des Statistischen Bundesamtes wurden zwischen Juli und September 71,4 Milliarden Kilowattstunden aus erneuerbaren Quellen ins deutsche Stromnetz eingespeist. Gegenüber dem Vorjahreszeitraum entspricht das einem Plus von 12,2 Prozent. Windenergie und Photovoltaik profitierten vom Ausbau der Anlagen und günstigen Wetterbedingungen. Der Anteil der Erneuerbaren an der inländischen Netzeinspeisung erhöhte sich von 64,4 auf 65,4 Prozent. Gleichzeitig nahm auch die konventionelle Erzeugung zu. Die Statistik beschreibt die Erzeugung und Einspeisung, nicht den gesamten deutschen Stromverbrauch.",
+      "sources": [
+        {
+          "name": "Statistisches Bundesamt – Pressemitteilung Nr. 421",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+          "type": "Primärquelle, amtliche Statistik"
+        }
+      ],
+      "checkedAt": "2026-12-22",
+      "editorialStatus": "pilot",
+      "publishedAt": null,
+      "revision": 1,
+      "corrections": [],
+      "eventPeriod": {
+        "from": "2026-07-01",
+        "to": "2026-09-30"
+      }
+    },
+    {
+      "id": "gs-2026-12-16-beyond-epica-award",
+      "region": "Europa",
+      "location": "Kopenhagen, Dänemark / europäisches Forschungskonsortium",
+      "category": "Wissenschaft und Forschung",
+      "eventDate": "2026-12-16",
+      "sourcePublished": "2026-12-17",
+      "title": "Auszeichnung für Europas Blick in die Klimageschichte der Erde",
+      "summary": "Das internationale Forschungsprojekt Beyond EPICA erhält den Into Change Award für seine Arbeit an antarktischem Eis.",
+      "body": "Am 16. Dezember wurde das europäische Forscherteam Beyond EPICA in Kopenhagen ausgezeichnet. In der Antarktis hat es bereits im Januar 2025 eine 2.800 Meter tiefe Eisbohrung abgeschlossen. Der Bohrkern eröffnet den Wissenschaftlern einen Blick auf mindestens 1,2 Millionen Jahre Klimageschichte. In winzigen Lufteinschlüssen finden sich Hinweise auf frühere Atmosphärenbedingungen. Die laufende Auswertung soll helfen, Veränderungen zwischen früheren Eiszeiten besser zu verstehen und Klimamodelle zu verbessern. Die Auszeichnung würdigt diesen Forschungsfortschritt; die wissenschaftliche Analyse ist noch nicht abgeschlossen.",
+      "sources": [
+        {
+          "name": "Europäische Kommission – Forschung und Innovation",
+          "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eu-funded-project-beyond-epica-wins-change-award-2026-reaching-least-12-million-years-climate-2026-12-17_en",
+          "type": "Primärquelle"
+        },
+        {
+          "name": "Alfred-Wegener-Institut",
+          "url": "https://www.awi.de/ueber-uns/service/presse/presse-detailansicht/beyond-epica-projekt-ausgezeichnet.html",
+          "type": "Forschungsbeteiligter"
+        }
+      ],
+      "checkedAt": "2026-12-22",
+      "editorialStatus": "pilot",
+      "publishedAt": null,
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-16-bhutan-malaria",
+      "region": "Welt",
+      "location": "Bhutan",
+      "category": "Medizin und Gesundheit",
+      "eventDate": "2026-12-16",
+      "sourcePublished": "2026-12-16",
+      "title": "Bhutan erreicht einen Meilenstein im Kampf gegen Malaria",
+      "summary": "Die Weltgesundheitsorganisation hat Bhutan offiziell als malariafrei zertifiziert.",
+      "body": "Die WHO hat am 16. Dezember Bhutan als malariafrei anerkannt. Das Zertifikat setzt voraus, dass die Übertragung im eigenen Land mindestens drei Jahre lang unterbrochen war und ein funktionierendes System zur Überwachung und Bekämpfung vorhanden ist. Bhutan setzte dafür unter anderem auf rasche Diagnosen, Behandlung und Kooperation über Grenzen hinweg. Der Erfolg ist das Ergebnis jahrzehntelanger Arbeit. Malariafreiheit bedeutet jedoch nicht, dass keine importierten Fälle mehr auftreten können; die Gesundheitsüberwachung muss fortgeführt werden.",
+      "sources": [
+        {
+          "name": "Weltgesundheitsorganisation (WHO)",
+          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+          "type": "Primärquelle, zertifizierende Institution"
+        },
+        {
+          "name": "Gesundheitsministerium Bhutan",
+          "url": "https://moh.gov.bt/events/bhutan-achieves-who-certification-of-malaria-elimination/",
+          "type": "Primärquelle, nationale Behörde"
+        }
+      ],
+      "checkedAt": "2026-12-22",
+      "editorialStatus": "pilot",
+      "publishedAt": null,
+      "revision": 1,
+      "corrections": []
+    }
+  ]
+}
