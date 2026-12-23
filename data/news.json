@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "Redaktionsprobe GUTE SEITEN",
-  "editionDate": "2026-12-22",
+  "editionDate": "2026-12-23",
   "status": "test-pilot",
   "notice": "Redaktionelle Testausgabe. Ausschließlich für das separate Testrepository freigegeben; keine Freigabe zur Übernahme in die eigentliche Webseite.",
   "articles": [
@@ -141,6 +141,141 @@
       "checkedAt": "2026-12-22",
       "editorialStatus": "pilot",
       "publishedAt": null,
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-24-seligenstadt-heiligabend-gemeinschaft",
+      "region": "Gemeinde",
+      "location": "Seligenstadt",
+      "category": "Menschen und Gesellschaft",
+      "eventDate": "2026-12-24",
+      "sourcePublished": "2026-12-14",
+      "title": "Heiligabend in Gesellschaft: Seligenstadt bietet einen offenen Weihnachtstisch an",
+      "summary": "Ein kostenloses Beisammensein mit Fahrdienst soll Menschen helfen, den Weihnachtsabend nicht allein zu verbringen.",
+      "body": "Das Projekt Seligenstadt lädt für den 24. Dezember von 16 bis 20.30 Uhr ins Bürgerhaus Riesen in der Sackgasse 14 ein. Das Angebot umfasst Speisen und Getränke; für ältere Menschen mit eingeschränkter Mobilität ist zudem eine Hin- und Rückfahrt vorgesehen. Die Teilnahme ist kostenlos. Die Initiative schafft eine konkrete Möglichkeit, an Weihnachten Gemeinschaft zu erleben. Die Veranstaltung ist angekündigt, hat aber zum Redaktionszeitpunkt noch nicht stattgefunden.",
+      "sources": [
+        {
+          "name": "Unser Seligenstadt – Veranstaltungskalender",
+          "url": "https://www.unser-seligenstadt.de/event/gemeinsam-gegen-einsamkeit-2",
+          "type": "Primärquelle, Veranstaltungsankündigung"
+        },
+        {
+          "name": "Seligenstadt Kompakt",
+          "url": "https://seligenstadt-kompakt.de/termin/gemeinsam-gegen-einsamkeit-am-heilig-abend/",
+          "type": "Ergänzende Berichterstattung (14.12.2026)"
+        }
+      ],
+      "checkedAt": "2026-12-23",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-23",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-21-hessen-skymi-abschluss",
+      "region": "Bundesland",
+      "location": "Mittelhessen / Marburg",
+      "category": "Bildung und Kultur",
+      "eventDate": null,
+      "sourcePublished": "2026-12-21",
+      "title": "Jugendliche aus Mittelhessen forschen bis in die Stratosphäre",
+      "summary": "Schulgruppen stellten in Marburg die Ergebnisse ihrer eigenen Wetterballon-Experimente vor.",
+      "body": "Beim Projekt SkyMi durchliefen Jugendliche aus mittelhessischen Schulen den Forschungsprozess von der Versuchsidee bis zur Auswertung. Im September starteten ihre Ballons; einer erreichte nach Angaben der Universität Marburg eine Höhe von 41 Kilometern. Anschließend wurden die Messkapseln geborgen und Daten unter anderem zu UV-Strahlung und Atmosphäre ausgewertet. Das hessische Bildungsministerium meldete am 21. Dezember die Abschlusspräsentation. Hochschulen und ein Schülerforschungszentrum begleiteten die Teams dabei.",
+      "sources": [
+        {
+          "name": "Hessisches Ministerium für Kultus, Bildung und Chancen",
+          "url": "https://kultus.hessen.de/presse/skymi-mittelhessen-hebt-ab-schuelerteams-praesentieren-forschungsergebnisse-aus-der-stratosphaere",
+          "type": "Primärquelle, Abschlussmeldung"
+        },
+        {
+          "name": "Philipps-Universität Marburg – Bericht über die Ballonmissionen",
+          "url": "https://www.uni-marburg.de/de/aktuelles/news/2026/schulexperimente-in-luftiger-hoehe",
+          "type": "Projektbeteiligte Hochschule"
+        }
+      ],
+      "checkedAt": "2026-12-23",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-23",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-11-26-de-kunststoff-aluminium-katalysator",
+      "region": "Deutschland",
+      "location": "Bayreuth / Karlsruhe",
+      "category": "Wissenschaft und Forschung",
+      "eventDate": "2026-11-26",
+      "sourcePublished": "2026-12-22",
+      "title": "Forschung eröffnet neue Wege für chemisch recycelbare Kunststoffe",
+      "summary": "Ein Team in Bayreuth und Karlsruhe hat mit einem Aluminiumkatalysator einen besser verarbeitbaren schwefelhaltigen Kunststoff hergestellt.",
+      "body": "Forschende der Universität Bayreuth und des Karlsruher Instituts für Technologie berichten über ein Verfahren, mit dem sich lange Molekülketten aus schwefelhaltigen Bausteinen bilden lassen. In Versuchen konnten sie daraus unter anderem Fasern und Schaumstoffe herstellen und Material chemisch wieder zerlegen. Das verbessert die Möglichkeiten, solche Kunststoffe zu nutzen und später zu verwerten. Die Ergebnisse erschienen bereits am 26. November in einer Fachzeitschrift; die Universität erläuterte sie am 22. Dezember. Ob das Verfahren wirtschaftlich und ökologisch im Industriemaßstab überzeugt, bleibt zu untersuchen.",
+      "sources": [
+        {
+          "name": "Universität Bayreuth – Pressemitteilung beim Informationsdienst Wissenschaft",
+          "url": "https://nachrichten.idw-online.de/2026/12/22/neue-erkenntnisse-bei-der-herstellung-recyclebarer-kunststoffe",
+          "type": "Primärquelle, Forschungsinstitution"
+        },
+        {
+          "name": "KIT – Fachpublikation in Angewandte Chemie",
+          "url": "https://publikationen.bibliothek.kit.edu/1000200107",
+          "type": "Originalforschung (online seit 26.11.2026)"
+        }
+      ],
+      "checkedAt": "2026-12-23",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-23",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-17-estland-restore2connect",
+      "region": "Europa",
+      "location": "Estland",
+      "category": "Umwelt und Natur",
+      "eventDate": "2026-12-17",
+      "sourcePublished": "2026-12-17",
+      "title": "Estland bereitet ein zehnjähriges Programm zur Wiederherstellung von Lebensräumen vor",
+      "summary": "Für ein Naturschutzprojekt mit 33 Millionen Euro Gesamtbudget sind 19,8 Millionen Euro aus dem EU-LIFE-Programm vorgesehen.",
+      "body": "Das estnische Klimaministerium und das Umweltinvestitionszentrum KIK kündigten das Vorhaben LIFE RESTore2Connect an. Es soll 2027 beginnen und sich auf vier Regionen konzentrieren, darunter die Nationalparks Alutaguse und Lahemaa. Geplant sind Arbeiten auf rund 4.000 Hektar Feuchtgebieten und an etwa 300 Kilometern Fließgewässern. Auch Lebensräume gefährdeter Arten sowie die Zusammenarbeit mit Landbesitzern sollen verbessert werden. Der Finanzrahmen steht laut den Projektträgern fest; der ökologische Erfolg der Maßnahmen muss erst durch die vorgesehene Überwachung belegt werden.",
+      "sources": [
+        {
+          "name": "Estnisches Klimaministerium",
+          "url": "https://www.kliimaministeerium.ee/uudised/euroopa-liit-investeerib-eesti-loodusesse-ligi-20-miljonit-eurot",
+          "type": "Primärquelle, Ministerium"
+        },
+        {
+          "name": "Estnisches Umweltinvestitionszentrum KIK",
+          "url": "https://kik.ee/et/uudised/kik-ja-kliimaministeerium-alustavad-ulatuslikku-eesti-looduse-taastamise-projekti",
+          "type": "Projektträger"
+        }
+      ],
+      "checkedAt": "2026-12-23",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-23",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-22-ocha-jahresbilanz-hilfe",
+      "region": "Welt",
+      "location": "Weltweit",
+      "category": "Menschen und Gesellschaft",
+      "eventDate": null,
+      "sourcePublished": "2026-12-22",
+      "title": "Humanitäre Hilfe erreicht weltweit mehr Menschen als zu Jahresbeginn angestrebt",
+      "summary": "Die Vereinten Nationen und ihre Hilfspartner berichten, dass sie 2026 rund 95 Millionen Menschen unterstützt haben.",
+      "body": "Das UN-Koordinierungsbüro für humanitäre Angelegenheiten OCHA zog am 22. Dezember eine vorläufige Jahresbilanz. Demnach erhielten etwa 95 Millionen Menschen lebenswichtige Hilfe, beispielsweise nach Überschwemmungen, Erdbeben oder bei Krankheitsausbrüchen. Angestrebt war zu Jahresbeginn die Unterstützung von 87 Millionen Menschen. Der Erfolg ist jedoch kein Zeichen dafür, dass der gesamte Bedarf gedeckt wäre: Laut OCHA standen nur 46 Prozent der benötigten Finanzierung zur Verfügung; rund 31 Millionen Menschen mit schweren humanitären Nöten konnten insbesondere wegen Geldmangels und Zugangshindernissen nicht erreicht werden.",
+      "sources": [
+        {
+          "name": "UN-Büro für die Koordinierung humanitärer Angelegenheiten (OCHA) – Jahresbilanz",
+          "url": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-democratic-republic-congo-south-sudan",
+          "type": "Primärquelle, koordinierende Organisation"
+        }
+      ],
+      "checkedAt": "2026-12-23",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-23",
       "revision": 1,
       "corrections": []
     }
