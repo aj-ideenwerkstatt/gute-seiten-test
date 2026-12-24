@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "Redaktionsprobe GUTE SEITEN",
-  "editionDate": "2026-12-23",
+  "editionDate": "2026-12-24",
   "status": "test-pilot",
   "notice": "Redaktionelle Testausgabe. Ausschließlich für das separate Testrepository freigegeben; keine Freigabe zur Übernahme in die eigentliche Webseite.",
   "articles": [
@@ -276,6 +276,142 @@
       "checkedAt": "2026-12-23",
       "editorialStatus": "pilot",
       "publishedAt": "2026-12-23",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-22-seligenstadt-regiomuseum-leihgabe",
+      "region": "Gemeinde",
+      "location": "Seligenstadt und Kreis Offenbach",
+      "category": "Bildung und Kultur",
+      "eventDate": "2026-12-22",
+      "sourcePublished": "2026-12-23",
+      "title": "19 Kunstwerke bereichern die Sammlung des Seligenstädter RegioMuseums",
+      "summary": "Historische Ortsansichten aus der Region kommen als kostenlose Dauerleihgabe ins Museum.",
+      "body": "Das RegioMuseum in Seligenstadt hat am 22. Dezember 19 Werke übernommen, die bisher bei der Sparkasse Langen-Seligenstadt verwahrt wurden. Die Sammlung umfasst 13 Aquarelle und sechs Druckgrafiken, darunter Ansichten der Einhardstadt aus dem Jahr 1845 und Bilder der Wasserburg Klein-Welzheim aus dem Jahr 1989. Auch Hainburg, Mühlheim und Heusenstamm sind vertreten. Die Werke verbleiben im Eigentum der Sparkasse, können aber künftig in Ausstellungen des Museums gezeigt werden. Konkrete Ausstellungstermine wurden noch nicht genannt.",
+      "sources": [
+        {
+          "name": "Kreis Offenbach – Mitteilung zur Leihgabe",
+          "url": "https://www.kreis-offenbach.de/Service/Medienservice/Alle-Pressemitteilungen/Regionale-Geschichte-im-Bild.php?ModID=255&FID=4013.3846.1",
+          "type": "Primärquelle, Museumsträger"
+        }
+      ],
+      "checkedAt": "2026-12-24",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-24",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-22-hessen-frauenhaus-mehrzweckraum",
+      "region": "Bundesland",
+      "location": "Landkreis Darmstadt-Dieburg, Hessen",
+      "category": "Menschen und Gesellschaft",
+      "eventDate": "2026-12-22",
+      "sourcePublished": "2026-12-22",
+      "title": "Frauenhaus in Südhessen erhält Förderung für mehr Raum für Kinder",
+      "summary": "Mit 80.000 Euro Landesmitteln kann ein zusätzlicher Raum für Spiel, Rückzug und therapeutische Angebote entstehen.",
+      "body": "Für die Erweiterung des Frauenhauses Darmstadt-Dieburg hat das hessische Sozialministerium am 22. Dezember einen Förderbescheid über 80.000 Euro an den Trägerverein übergeben. Von den voraussichtlich rund 105.000 Euro Gesamtkosten übernimmt der Verein den Rest. Der neue Mehrzweckraum soll unter anderem Kindern, die mit ihren Müttern Schutz vor häuslicher Gewalt suchen, mehr Platz für Spiel und Unterstützung bieten. Dazu fehlten bisher geeignete räumliche Möglichkeiten. Die Fertigstellung ist für 2027 vorgesehen; die Förderung bedeutet noch nicht, dass der Raum bereits nutzbar ist.",
+      "sources": [
+        {
+          "name": "Hessisches Ministerium für Arbeit, Integration, Jugend und Soziales",
+          "url": "https://soziales.hessen.de/presse/frauenhaus-darmstadt-dieburg-wird-um-mehrzweckraum-erweitert",
+          "type": "Primärquelle, Fördermittelgeber"
+        }
+      ],
+      "checkedAt": "2026-12-24",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-24",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-14-de-tuebingen-genomsequenzierung",
+      "region": "Deutschland",
+      "location": "Tübingen, Baden-Württemberg",
+      "category": "Wissenschaft und Forschung",
+      "eventDate": "2026-12-14",
+      "sourcePublished": "2026-12-22",
+      "title": "Tübinger Forschende erschließen schwer lesbare Bereiche des Erbguts",
+      "summary": "Ein vereinfachtes Verfahren ermöglicht detailliertere Genomkarten und könnte langfristig die Diagnostik seltener Erkrankungen erleichtern.",
+      "body": "Ein Team des Universitätsklinikums Tübingen hat das Erbgut von 23 Menschen mit einem einzigen Sequenzierverfahren untersucht. Statt unterschiedliche Technologien zu kombinieren, rekonstruierten die Forschenden 360 Chromosomen vollständig ohne Lücken und weitere 446 nahezu vollständig. Das entspricht zusammen rund drei Vierteln der untersuchten Chromosomen. Die Ergebnisse sind für die Forschung interessant, weil krankheitsrelevante Veränderungen auch in bisher schwer untersuchbaren Abschnitten liegen können. Ob das Verfahren im klinischen Alltag tatsächlich mehr Diagnosen ermöglicht, muss sich noch zeigen. Die Fachstudie erschien am 14. Dezember; das Klinikum berichtete darüber am 22. Dezember.",
+      "sources": [
+        {
+          "name": "Universitätsklinikum Tübingen – Mitteilung vom 22. Dezember",
+          "url": "https://www.medizin.uni-tuebingen.de/de/das-klinikum/pressemeldungen/meldung/825?press_str=",
+          "type": "Primärquelle, Forschungseinrichtung"
+        },
+        {
+          "name": "Nature Communications – Originalstudie (PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864741/",
+          "type": "Primärquelle, wissenschaftliche Fachpublikation"
+        }
+      ],
+      "checkedAt": "2026-12-24",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-24",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-14-europa-schweiz-erasmus",
+      "region": "Europa",
+      "location": "Schweiz und Europäische Union",
+      "category": "Bildung und Kultur",
+      "eventDate": "2026-12-14",
+      "sourcePublished": "2026-12-15",
+      "title": "Schweiz öffnet den Weg zurück zum europäischen Bildungsprogramm Erasmus+",
+      "summary": "Beide Parlamentskammern haben die Finanzierung für 2027 bewilligt. Damit werden mehr grenzüberschreitende Bildungs- und Jugendprojekte möglich.",
+      "body": "Nach dem Ständerat stimmte am 14. Dezember auch der Schweizer Nationalrat einem Verpflichtungskredit von 192,6 Millionen Franken zu. Nach Angaben der Schweizer Bundesbehörden sind damit die Voraussetzungen erfüllt, um ab 1. Januar 2027 wieder vollständig an Erasmus+ teilzunehmen. Schweizer Bildungseinrichtungen sowie Jugend- und Sportorganisationen können sich gleichberechtigt an den ausgeschriebenen Projekten beteiligen. Davon können unter anderem Auszubildende, Studierende, Lehrkräfte und junge Menschen außerhalb der Schule profitieren. Die Finanzierung gilt für das Jahr 2027; die Teilnahme an nachfolgenden Programmgenerationen ist damit nicht automatisch beschlossen.",
+      "sources": [
+        {
+          "name": "Schweizer Eidgenossenschaft – Departement für Wirtschaft, Bildung und Forschung",
+          "url": "https://www.wbf.admin.ch/en/newnsb/QgsBY3QXtZfB",
+          "type": "Primärquelle, Schweizer Bundesbehörde"
+        },
+        {
+          "name": "Europäische Kommission – Erasmus+ Mitteilung vom 16. Dezember",
+          "url": "https://erasmus-plus.ec.europa.eu/whats-new/news/switzerland-welcomed-into-the-erasmus-family-in-2027",
+          "type": "Primärquelle, Programmanbieter"
+        }
+      ],
+      "checkedAt": "2026-12-24",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-24",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-17-welt-big-catch-up-abschlussbilanz",
+      "region": "Welt",
+      "location": "36 teilnehmende Länder",
+      "category": "Medizin und Gesundheit",
+      "eventDate": null,
+      "eventPeriod": "April 2023 bis März 2026 (Programmumsetzung)",
+      "sourcePublished": "2026-12-17",
+      "title": "Mehr als 21 Millionen Kinder erhielten nachgeholte Impfungen",
+      "summary": "Die Abschlussbilanz einer internationalen Initiative zeigt, dass viele während der Pandemie entstandene Impflücken geschlossen werden konnten.",
+      "body": "Die Weltgesundheitsorganisation und ihre Partner haben am 17. Dezember die Ergebnisse der Initiative Big Catch-Up veröffentlicht. In 36 Ländern wurden schätzungsweise 159 Millionen nachzuholende Impfdosen verabreicht. Über 21 Millionen Kinder im Alter von einem bis knapp fünf Jahren erhielten mindestens eine solche Impfung; mehr als 17 Millionen von ihnen bekamen erstmals eine Masernimpfung. Gesundheitskräfte und Freiwillige erreichten auch Familien in schwer zugänglichen Regionen. Die Zahlen bedeuten nicht, dass alle betroffenen Kinder nun vollständig geimpft sind. Dauerhaft erreichbare reguläre Impfangebote bleiben notwendig.",
+      "sources": [
+        {
+          "name": "WHO und UNICEF – Ergebnisbericht vom 17. Dezember",
+          "url": "https://www.who.int/publications/i/item/9789240127050",
+          "type": "Primärquelle, Abschlussbericht"
+        },
+        {
+          "name": "WHO – Erläuterung der Ergebnisse",
+          "url": "https://www.who.int/news-room/feature-stories/detail/closing-the-gap--how-countries-ensure-children-benefit-from-vital-doses",
+          "type": "Primärquelle, Programmbeteiligte"
+        },
+        {
+          "name": "WHO, UNICEF und Gavi – vorläufige Bilanz vom April",
+          "url": "https://www.who.int/news/item/24-04-2026-largest-catch-up-initiative-delivers-over-100-million-childhood-vaccinations",
+          "type": "Primärquelle, Ende der Programmumsetzung"
+        }
+      ],
+      "checkedAt": "2026-12-24",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-24",
       "revision": 1,
       "corrections": []
     }
