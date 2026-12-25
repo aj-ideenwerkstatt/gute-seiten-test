@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "Redaktionsprobe GUTE SEITEN",
-  "editionDate": "2026-12-24",
+  "editionDate": "2026-12-25",
   "status": "test-pilot",
   "notice": "Redaktionelle Testausgabe. Ausschließlich für das separate Testrepository freigegeben; keine Freigabe zur Übernahme in die eigentliche Webseite.",
   "articles": [
@@ -412,6 +412,125 @@
       "checkedAt": "2026-12-24",
       "editorialStatus": "pilot",
       "publishedAt": "2026-12-24",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-23-seligenstadt-archiv-findmittel",
+      "region": "Gemeinde",
+      "location": "Seligenstadt, Froschhausen und Klein-Welzheim",
+      "category": "Bildung und Kultur",
+      "eventDate": null,
+      "eventPeriod": "2026 (Jahresrückblick)",
+      "sourcePublished": "2026-12-23",
+      "title": "Ortsgeschichte von Froschhausen und Klein-Welzheim wird online leichter auffindbar",
+      "summary": "Das Stadtarchiv hat die Findmittel der beiden früheren Gemeinden in die hessische Archivdatenbank aufgenommen.",
+      "body": "Wer nach der Geschichte von Froschhausen oder Klein-Welzheim forscht, kann die passenden Archivunterlagen nun leichter im Internet finden. Nach dem Jahresrückblick der Stadt Seligenstadt vom 23. Dezember wurden im Jahr 2026 auch die Bestandsverzeichnisse dieser beiden historischen Gemeindearchive in das Portal Arcinsys übertragen. Damit sind die Titel der verzeichneten Unterlagen des Stadtarchivs bis auf die Bildersammlung online recherchierbar. Die Originaldokumente selbst sind dadurch nicht automatisch digital abrufbar. Außerdem wurden mit Landesmitteln historische Schriftstücke aus dem 16. bis zum 19. Jahrhundert restauriert, darunter Gerichtsprotokolle.",
+      "sources": [
+        {
+          "name": "Stadt Seligenstadt – Jahresrückblick Sport und Kultur vom 23. Dezember",
+          "url": "https://www.seligenstadt.de/rathaus-und-politik/aktuelles/pressemitteilungen/12-2026/jahresrueckblick-sport-und-kultur-in-seligenstadt/",
+          "type": "Primärquelle, Stadtverwaltung"
+        },
+        {
+          "name": "Arcinsys Hessen – Verzeichnis des Stadtarchivs Seligenstadt",
+          "url": "https://arcinsys.hessen.de/arcinsys/showArchiveDetails?archiveId=231",
+          "type": "Primärquelle, Archivportal"
+        }
+      ],
+      "checkedAt": "2026-12-25",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-25",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-18-hessen-kira-pilotabschluss",
+      "region": "Bundesland",
+      "location": "Darmstadt und Kreis Offenbach, Hessen",
+      "category": "Wirtschaft und Innovation",
+      "eventDate": "2026-12-18",
+      "sourcePublished": "2026-12-17",
+      "title": "Hessischer Shuttle-Versuch liefert Erkenntnisse für den Nahverkehr",
+      "summary": "Über 130.000 Kilometer legten die autonomen Testfahrzeuge des Projekts KIRA zurück. Eine weitere Erprobung ist vorgesehen.",
+      "body": "Das Pilotprojekt KIRA von Rhein-Main-Verkehrsverbund und Deutscher Bahn ist zum 18. Dezember beendet worden. Seit Juni 2024 waren selbstfahrende Fahrzeuge in Teilen Darmstadts und des Kreises Offenbach unterwegs, seit Mai 2025 auch mit Fahrgästen. Die wissenschaftliche Begleitforschung berichtet von mehr als 6.000 registrierten Interessierten. Rund drei Viertel der befragten Testpersonen hielten eine künftige Nutzung solcher Shuttles als Ergänzung zu ihren bisherigen Verkehrsmitteln für wahrscheinlich. Für 2027 ist ein Folgeprojekt mit größeren, barrierefreien Fahrzeugen vorgesehen. Ein flächendeckender Regelbetrieb oder ein nachgewiesener Rückgang der Autofahrten ist damit noch nicht erreicht.",
+      "sources": [
+        {
+          "name": "Deutsches Zentrum für Luft- und Raumfahrt – Bilanz und Begleitforschung",
+          "url": "https://www.dlr.de/de/ts/aktuelles/nachrichten/2026/bilanz-des-pilotprojekts-kira",
+          "type": "Primärquelle, wissenschaftliche Begleitung"
+        },
+        {
+          "name": "RMV – KIRA-Projektbilanz vom 17. Dezember",
+          "url": "https://kira-autonom.de/news/kira-meilenstein-fuer-autonomen-oepnv/",
+          "type": "Primärquelle, Projektträger"
+        }
+      ],
+      "checkedAt": "2026-12-25",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-25",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-19-de-drei-millionen-batteriespeicher",
+      "region": "Deutschland",
+      "location": "Deutschland",
+      "category": "Umwelt und Natur",
+      "eventDate": null,
+      "eventPeriod": "Dezember 2026 (Registerauswertung)",
+      "sourcePublished": "2026-12-19",
+      "title": "Deutschland zählt mehr als drei Millionen stationäre Batteriespeicher",
+      "summary": "Der Ausbau von Stromspeichern hat eine neue Marke erreicht. Auch größere Anlagen tragen zunehmend zum Kapazitätszuwachs bei.",
+      "body": "Auswertungen des Marktstammdatenregisters der Bundesnetzagentur durch den Bundesverband Solar- und Batteriewirtschaft vom 19. Dezember und das Internationale Wirtschaftsforum Regenerative Energien vom 22. Dezember zeigen, dass im Dezember erstmals mehr als drei Millionen stationäre Batteriespeicher registriert waren. Den größten Teil der Anlagen bilden Heimspeicher. Zugleich wurden 2026 bis zum Auswertungszeitpunkt rund fünf Gigawattstunden zusätzliche Kapazität bei Großspeichern erfasst. Solche Speicher können helfen, Strom zeitlich flexibler zu nutzen. Ob und in welchem Umfang sie das Stromnetz entlasten, hängt unter anderem von Standort und Betriebsweise ab; niedrigere Strompreise sind dadurch nicht garantiert.",
+      "sources": [
+        {
+          "name": "Bundesverband Solar- und Batteriewirtschaft – Registerauswertung vom 19. Dezember",
+          "url": "https://www.solarwirtschaft.de/2026/12/19/deutschland-knackt-marke-von-drei-millionen-batteriespeichern/",
+          "type": "Primärquelle, eigene Auswertung amtlicher Registerdaten (Branchenverband)"
+        },
+        {
+          "name": "IWR – eigene Registerauswertung vom 22. Dezember",
+          "url": "https://www.iwr.de/news/deutschland-ueberschreitet-marke-von-drei-millionen-batteriespeichern-grossspeicher-auf-rekordkurs-news40271",
+          "type": "Primärquelle, eigene Auswertung amtlicher Registerdaten"
+        }
+      ],
+      "checkedAt": "2026-12-25",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-25",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-23-welt-vietnam-thailand-saruskraniche",
+      "region": "Welt",
+      "location": "Tram-Chim-Nationalpark, Vietnam / Thailand",
+      "category": "Tierschutz",
+      "eventDate": "2026-12-23",
+      "sourcePublished": "2026-12-23",
+      "title": "Thailand und Vietnam stärken gemeinsam den Schutz der Saruskraniche",
+      "summary": "Zwölf seltene Kraniche sind im vietnamesischen Nationalpark Tram Chim angekommen. Sie sollen zur Erhaltung der Art beitragen.",
+      "body": "Am 23. Dezember übergab Thailand zwölf Saruskraniche an Vietnam, darunter je sechs männliche und weibliche Tiere. Die Provinz Dong Thap bestätigte am Folgetag, dass die Vögel sicher im Tram-Chim-Nationalpark eingetroffen sind und dort zunächst betreut und an ihre neue Umgebung gewöhnt werden. Der Nationalpark im Mekongdelta war einst ein wichtiges Gebiet für die Kraniche; ihre Zahl ist im Lauf der Jahre stark gesunken. Ein bis 2032 angelegtes Schutzprogramm verbindet die Zucht und mögliche spätere Auswilderung mit der Wiederherstellung von Feuchtlebensräumen. Die Übergabe ist ein weiterer konkreter Schritt der Zusammenarbeit, aber noch kein Nachweis einer Erholung der frei lebenden Bestände.",
+      "sources": [
+        {
+          "name": "Provinz Dong Thap – Bericht über die Übergabe vom 23. Dezember",
+          "url": "https://dongthap.gov.vn/web/cong-thong-tin-dtp/tin-tuc/chi-tiet?id=13132272",
+          "type": "Primärquelle, zuständige Provinzverwaltung"
+        },
+        {
+          "name": "Provinz Dong Thap – Bestätigung der Ankunft im Nationalpark am 24. Dezember",
+          "url": "https://www.dongthap.gov.vn/web/cong-thong-tin-dtp/tin-tuc/chi-tiet?id=13174798",
+          "type": "Primärquelle, zuständige Provinzverwaltung"
+        },
+        {
+          "name": "Voice of Vietnam – Bericht zum Artenschutzprogramm",
+          "url": "https://english.vov.vn/en/society/tram-chim-national-park-receives-12-sarus-cranes-from-thailand-post1800496.vov",
+          "type": "Ergänzende Quelle, öffentlich-rechtlicher Rundfunk"
+        }
+      ],
+      "checkedAt": "2026-12-25",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-25",
       "revision": 1,
       "corrections": []
     }
