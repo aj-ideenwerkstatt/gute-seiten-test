@@ -46,7 +46,9 @@
       if (!data || !Array.isArray(data.articles)) throw new Error("Ungültige Redaktionsdatei");
       $("edition").textContent = "Redaktionsprobe · " + formatDate(data.editionDate);
       $("articles").replaceChildren();
-      for (const article of data.articles) {
+      // Neueste Redaktionsausgaben zuerst; Reihenfolge innerhalb einer Ausgabe beibehalten.
+      const sorted = [...data.articles].sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""));
+      for (const article of sorted) {
         const card = create("article");
         card.id = article.id;
         card.append(create("span",article.region,"region"),create("p",article.category,"category"),create("h3",article.title),
