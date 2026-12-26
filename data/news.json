@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "Redaktionsprobe GUTE SEITEN",
-  "editionDate": "2026-12-25",
+  "editionDate": "2026-12-26",
   "status": "test-pilot",
   "notice": "Redaktionelle Testausgabe. Ausschließlich für das separate Testrepository freigegeben; keine Freigabe zur Übernahme in die eigentliche Webseite.",
   "articles": [
@@ -531,6 +531,142 @@
       "checkedAt": "2026-12-25",
       "editorialStatus": "pilot",
       "publishedAt": "2026-12-25",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-23-seligenstadt-vereinsfoerderung-jahresbilanz",
+      "region": "Gemeinde",
+      "location": "Seligenstadt",
+      "category": "Ehrenamt und soziales Engagement",
+      "eventDate": null,
+      "eventPeriod": "2026 (Jahresbilanz vom 23. Dezember)",
+      "sourcePublished": "2026-12-23",
+      "title": "Seligenstadt unterstützt 104 Vereine mit knapp 150.000 Euro",
+      "summary": "Die städtische Jahresbilanz beziffert die 2026 ausgezahlte allgemeine Vereinsförderung auf rund 149.052 Euro. Hinzu kommen Zuschüsse für Investitionen.",
+      "body": "Der am 23. Dezember veröffentlichte Jahresrückblick zu Sport und Kultur zeigt, wie die Stadt ihre Vereine finanziell unterstützt hat. Rund 72.321 Euro der allgemeinen Förderung gingen an 15 Sportvereine, rund 23.646 Euro an 14 Musikvereine und rund 53.058 Euro an 75 weitere Vereine. Zusätzlich erhielt die Sportvereinigung Seligenstadt 30.000 Euro für die Dachsanierung ihres Vereinsheims. Weitere 23 Vereine erhielten zusammen 48.800 Euro für Investitionen in ihre Anlagen oder langlebige Ausstattung. Das sind konkrete finanzielle Beiträge zur Arbeit der Vereine. Welchen langfristigen Nutzen die einzelnen Investitionen haben, geht aus der Jahresbilanz noch nicht hervor.",
+      "sources": [
+        {
+          "name": "Stadt Seligenstadt – Jahresrückblick Sport und Kultur 2026, Abschnitt Vereinsförderung",
+          "url": "https://www.seligenstadt.de/rathaus-und-politik/aktuelles/pressemitteilungen/12-2026/jahresrueckblick-sport-und-kultur-in-seligenstadt/",
+          "type": "Primärquelle, Stadtverwaltung"
+        }
+      ],
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-26",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-22-hessen-friedberg-seewiese-inklusion",
+      "region": "Bundesland",
+      "location": "Friedberg, Wetteraukreis",
+      "category": "Menschen und Gesellschaft",
+      "eventDate": "2026-12-22",
+      "sourcePublished": "2026-12-22",
+      "title": "Friedberg erhält Förderung für barrierefreie Freizeitangebote",
+      "summary": "Rund 525.000 Euro Landesmittel unterstützen den geplanten barrierefreien Umbau des Naherholungsgebiets Seewiese.",
+      "body": "Am 22. Dezember erhielt die Stadt Friedberg einen Förderbescheid des Landes Hessen. Der Zuschuss entspricht laut Sozialministerium rund 80 Prozent der förderfähigen Kosten des Projekts Inklusive Seewiese. Das Naherholungsgebiet, das auch Sportflächen und Veranstaltungen beherbergt, soll leichter zugänglich werden. Vorgesehen sind unter anderem ein tastbares Leitsystem, eine öffentliche Toilette, ein zugänglicher Trinkbrunnen und zusätzliche inklusive Sportangebote. Die Förderung ist bewilligt; die bauliche Umsetzung steht noch aus. Ein Fertigstellungstermin wurde in der Mitteilung nicht genannt.",
+      "sources": [
+        {
+          "name": "Hessisches Sozialministerium – Förderbescheid vom 22. Dezember",
+          "url": "https://soziales.hessen.de/presse/foerderbescheid-fuer-barrierefreie-gestaltung-des-naherholungsgebiets-seewiese",
+          "type": "Primärquelle, Fördermittelgeber"
+        }
+      ],
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-26",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-21-de-berlin-zeitkristalle-synchronisation",
+      "region": "Deutschland",
+      "location": "Berlin / Bariloche, Argentinien",
+      "category": "Wissenschaft und Forschung",
+      "eventDate": "2026-12-21",
+      "sourcePublished": "2026-12-21",
+      "title": "Forschung bringt Zeitkristalle auf einem Chip in einen gemeinsamen Rhythmus",
+      "summary": "Ein deutsch-argentinisches Forschungsteam hat gezeigt, dass mehrere winzige Quantensysteme ihre extrem schnellen Schwingungen aufeinander abstimmen können.",
+      "body": "In der am 21. Dezember in Nature Communications veröffentlichten Studie untersuchten Forschende des Berliner Paul-Drude-Instituts und argentinischer Partner sogenannte kontinuierliche Zeitkristalle. Das sind hier Quantenzustände, die bei gleichbleibender Energiezufuhr durch Laserlicht einen eigenen periodischen Rhythmus entwickeln. Im Versuch konnten sich verschiedene Bereiche eines Halbleiterchips gegenseitig zum Schwingen anregen und synchronisieren. Die gemessenen Frequenzen liegen im Gigahertz-Bereich, also bei Milliarden Schwingungen pro Sekunde. Die Erkenntnisse könnten einmal helfen, winzige Signalquellen für optische und elektronische Schaltungen zu entwickeln. Bis zu einer praktisch einsetzbaren Technik ist jedoch weitere Forschung nötig; das Experiment benötigt eine kontinuierliche Energiezufuhr.",
+      "sources": [
+        {
+          "name": "Paul-Drude-Institut – Pressemitteilung vom 22. Dezember",
+          "url": "https://nachrichten.idw-online.de/2026/12/22/synchronisierte-zeitkristalle-auf-einem-chip",
+          "type": "Primärquelle, beteiligtes Forschungsinstitut über idw"
+        },
+        {
+          "name": "Nature Communications – Originalstudie, veröffentlicht am 21. Dezember (PDF)",
+          "url": "https://www.nature.com/articles/s41467-026-79765-2.pdf#page=1",
+          "type": "Primärquelle, wissenschaftliche Publikation"
+        }
+      ],
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-26",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-23-europa-arzneimittelreform-inkrafttreten",
+      "region": "Europa",
+      "location": "Europäische Union",
+      "category": "Medizin und Gesundheit",
+      "eventDate": "2026-12-23",
+      "sourcePublished": "2026-12-03",
+      "title": "EU schafft neue rechtliche Grundlage für eine bessere Arzneimittelversorgung",
+      "summary": "Die neuen EU-Arzneimittelvorschriften sind am 23. Dezember in Kraft getreten. Sie sollen die Versorgung mit wichtigen Medikamenten sichern und Forschung fördern.",
+      "body": "Die im Amtsblatt der EU am 3. Dezember veröffentlichten Vorschriften modernisieren die Regeln für Arzneimittel. Ein Ziel ist es, Lieferengpässe durch bessere Zusammenarbeit, frühere Meldungen und Vorsorgepläne zu vermeiden. Zudem sind Anreize für die Entwicklung von Medikamenten gegen bislang unzureichend behandelbare Erkrankungen vorgesehen. Die Europäische Arzneimittel-Agentur weist darauf hin, dass die Regeln schrittweise umgesetzt werden: Vorgaben zur Überwachung und Bewältigung von Engpässen greifen ab Juni 2027, die Verordnung allgemein ab Dezember 2028. Der rechtliche Schritt ist vollzogen. Ob Medikamente dadurch tatsächlich schneller und breiter verfügbar werden, wird sich erst bei der Umsetzung zeigen.",
+      "sources": [
+        {
+          "name": "Europäische Kommission – Überblick über das neue Arzneimittelrecht",
+          "url": "https://health.ec.europa.eu/medicinal-products/new-eu-pharmaceutical-legislation-2026_en",
+          "type": "Primärquelle, Europäische Kommission"
+        },
+        {
+          "name": "EMA mit Europäischer Kommission und HMA – Fragen und Antworten zur Umsetzung (8. Dezember, PDF)",
+          "url": "https://health.ec.europa.eu/document/download/9825ace5-4832-486f-8aad-f6f1dc3b28f7_en?filename=mp_2026_eu-pharma-legislation_faq_en.pdf&prefLang=lv#page=3",
+          "type": "Primärquelle, Europäische Arzneimittel-Agentur"
+        }
+      ],
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-26",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-23-welt-kenia-ebola-ausbruch-beendet",
+      "region": "Welt",
+      "location": "Kenia",
+      "category": "Medizin und Gesundheit",
+      "eventDate": "2026-12-23",
+      "sourcePublished": "2026-12-23",
+      "title": "Kenia beendet seinen Ebola-Ausbruch nach 42 Tagen ohne neuen bestätigten Fall",
+      "summary": "Die kenianischen Gesundheitsbehörden und die WHO bestätigen, dass der seit Oktober aufgetretene Ebola-Ausbruch eingedämmt ist. Die Überwachung wird fortgesetzt.",
+      "body": "Am 23. Dezember erklärte Kenias Gesundheitsministerium den Ausbruch der durch das Bundibugyo-Virus verursachten Ebola-Erkrankung offiziell für beendet. Seit der Entlassung des letzten Patienten aus der Behandlung waren 42 Tage ohne einen weiteren bestätigten Fall vergangen. Nach Angaben der WHO wurden insgesamt neun Fälle registriert; sieben Erkrankte erholten sich, zwei Menschen starben. Gesundheitsdienste verfolgten die Kontakte bereits frühzeitig, weitere Erkrankte befanden sich bei Auftreten ihrer Symptome in Quarantäne. Die Behörden wollen die verstärkte Überwachung 90 Tage fortsetzen. Ebola ist in der Region weiterhin aktiv, das Ende dieses Ausbruchs bedeutet daher nicht, dass die Gefahr neuer Fälle vorüber ist.",
+      "sources": [
+        {
+          "name": "WHO Regionalbüro Afrika – Mitteilung vom 23. Dezember",
+          "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
+          "type": "Primärquelle, WHO"
+        },
+        {
+          "name": "Kenianisches Gesundheitsministerium – offizielle Erklärung",
+          "url": "https://www.health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
+          "type": "Primärquelle, Gesundheitsministerium"
+        },
+        {
+          "name": "Africa CDC – Bestätigung der Eindämmung",
+          "url": "https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/",
+          "type": "Ergänzende Primärquelle, Gesundheitsagentur der Afrikanischen Union"
+        }
+      ],
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-26",
       "revision": 1,
       "corrections": []
     }
