@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "Redaktionsprobe GUTE SEITEN",
-  "editionDate": "2026-12-26",
+  "editionDate": "2026-12-27",
   "status": "test-pilot",
   "notice": "Redaktionelle Testausgabe. Ausschließlich für das separate Testrepository freigegeben; keine Freigabe zur Übernahme in die eigentliche Webseite.",
   "articles": [
@@ -667,6 +667,125 @@
       "checkedAt": "2026-12-26",
       "editorialStatus": "pilot",
       "publishedAt": "2026-12-26",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-23-rodgau-art-sos-hilfe",
+      "region": "Gemeinde",
+      "location": "Rodgau",
+      "category": "Ehrenamt und soziales Engagement",
+      "eventDate": null,
+      "sourcePublished": "2026-12-23",
+      "title": "Rodgauer Kunstveranstaltung ermöglicht 4.660 Euro für Kinderprojekte",
+      "summary": "Der Erlös einer ehrenamtlich betriebenen Cafeteria und eine Beteiligung der Stadt kommen Einrichtungen für Kinder zugute.",
+      "body": "Die Stadt Rodgau berichtete am 23. Dezember, dass der SOS-Helferkreis aus seiner Cafeteria bei der diesjährigen Rodgau ART 4.160 Euro erwirtschaftet hat. Die Stadt übergab dem Verein zusätzlich 500 Euro aus den Standgebühren der Kunstausstellung. Zusammen stehen damit 4.660 Euro für SOS-Kinderdorf-Projekte in Brandenburg und Polen sowie eine Tageseinrichtung in Frankfurt-Sossenheim zur Verfügung. Ehrenamtliche verbinden hier eine örtliche Kulturveranstaltung mit konkreter Unterstützung für Kinder. Die Stadt nennt die vorgesehenen Empfänger, aber keine Einzelbeträge pro Einrichtung.",
+      "sources": [
+        {
+          "name": "Stadt Rodgau – Mitteilung zur Spendenübergabe",
+          "url": "https://www.rodgau.de/de/aktuelles/pressemeldungen/pressemeldungen-2026/pm-dezember-2026/spendenuebergabe-nach-rodgau-art-fuer-den-sos-helferkreis-e-v/",
+          "type": "Primärquelle, Stadtverwaltung"
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-27",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-13-de-probsteierhagen-bahnanschluss",
+      "region": "Deutschland",
+      "location": "Probsteierhagen / Schleswig-Holstein",
+      "category": "Menschen und Gesellschaft",
+      "eventDate": "2026-12-13",
+      "sourcePublished": "2026-12-23",
+      "title": "Probsteierhagen ist nach fast 50 Jahren wieder per Bahn erreichbar",
+      "summary": "Seit Mitte Dezember verbindet die Regionalbahn den Ort wieder mit Kiel. Eine erste Betriebsbilanz nennt Interesse an der Verbindung, aber auch Zugausfälle.",
+      "body": "Der reguläre Verkehr nach Probsteierhagen wurde am 13. Dezember aufgenommen. Die Regionalbahn RB 76 soll die Gemeinde stündlich mit Kiel verbinden; die vorgesehene Fahrzeit beträgt 19 Minuten. Für die Wiederanbindung wurden rund fünf Kilometer Strecke ertüchtigt und ein neuer, stufenfrei zugänglicher Bahnsteig mit Blindenleitsystem gebaut. Der Nahverkehrsverbund berichtete am 23. Dezember, dass viele Menschen die kostenlosen Probefahrten zum Auftakt genutzt hätten. Zugleich kam es wegen technischer Störungen und Personalproblemen zu Ausfällen. Die Wiederanbindung ist ein konkreter Fortschritt für den Nahverkehr, dessen Zuverlässigkeit sich erst im Regelbetrieb erweisen muss.",
+      "sources": [
+        {
+          "name": "NAH.SH – erste Betriebsbilanz vom 23. Dezember",
+          "url": "https://www.nah.sh/de/themen/neuigkeiten/gelungener-start-fuer-die-neue-bahnstation-probsteierhagen-mit-einigen-startschwierigkeiten/",
+          "type": "Primärquelle, Nahverkehrsverbund"
+        },
+        {
+          "name": "NAH.SH – Eröffnung und technische Ausstattung",
+          "url": "https://www.nah.sh/de/themen/neuigkeiten/naechster-halt-probsteierhagen/",
+          "type": "Ergänzende Primärquelle"
+        },
+        {
+          "name": "Bahnblogstelle – Bericht zur Betriebsbilanz",
+          "url": "https://bahnblogstelle.com/268561/trotz-problemen-positive-erste-bilanz-fuer-neue-bahnstation-in-probsteierhagen/",
+          "type": "Ergänzende Fachberichterstattung"
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-27",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-23-europa-eurostat-erneuerbare-strom-q3",
+      "region": "Europa",
+      "location": "Europäische Union",
+      "category": "Umwelt und Natur",
+      "eventDate": null,
+      "eventPeriod": "Juli bis September 2026",
+      "sourcePublished": "2026-12-23",
+      "title": "Erneuerbare liefern mehr als die Hälfte der EU-Stromerzeugung im dritten Quartal",
+      "summary": "Eurostat meldet für Juli bis September einen Anstieg des erneuerbaren Anteils von 49,6 auf 50,7 Prozent gegenüber dem entsprechenden Vorjahresquartal.",
+      "body": "Die am 23. Dezember veröffentlichten EU-Zahlen zeigen, dass erneuerbare Energiequellen im dritten Quartal 2026 mehr als die Hälfte der Nettostromerzeugung ausmachten: 50,7 Prozent gegenüber 49,6 Prozent im dritten Quartal 2025. Der Zuwachs beträgt 1,1 Prozentpunkte. Die Situation unterscheidet sich erheblich zwischen den Ländern: Eurostat nennt für Lettland 96,9 Prozent, für Dänemark 96,2 Prozent und für Malta 13,5 Prozent. Die Zahlen betreffen allein die Stromerzeugung, nicht den gesamten Energieverbrauch oder den Anteil am Bruttostromverbrauch. Aus einem einzelnen Quartal lässt sich zudem noch kein Jahreswert ableiten.",
+      "sources": [
+        {
+          "name": "Eurostat – EU-Stromerzeugung im dritten Quartal 2026",
+          "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261223-3",
+          "type": "Primärquelle, EU-Statistikamt"
+        },
+        {
+          "name": "The Brussels Times – Einordnung der Länderunterschiede",
+          "url": "https://www.brusselstimes.com/eu-affairs/2462149/eu-renewables-cross-50-threshold-in-q3-2026-but-stark-national-divides-persist",
+          "type": "Ergänzende Berichterstattung"
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-27",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-01-welt-palmyra-sihek-auswilderung",
+      "region": "Welt",
+      "location": "Palmyra-Atoll / Pazifik",
+      "category": "Tierschutz",
+      "eventDate": "2026-12-01",
+      "eventPeriod": "27. November und 1. Dezember 2026",
+      "sourcePublished": "2026-12-22",
+      "title": "Fünf weitere Guam-Eisvögel leben wieder in freier Natur",
+      "summary": "Ein internationales Artenschutzprogramm meldet, dass auf dem Palmyra-Atoll nun 14 Guam-Eisvögel frei leben und die neu ausgewilderten Vögel selbst Nahrung finden.",
+      "body": "Am 27. November und 1. Dezember wurden fünf Guam-Eisvögel, auch Sihek genannt, auf dem geschützten Palmyra-Atoll freigelassen. Dort leben bereits seit 2024 neun Tiere dieser Art. In ihrer ursprünglichen Heimat Guam verschwanden die Vögel nach der Einschleppung einer Schlangenart; die letzte Sichtung in freier Natur dort war 1988. Forschende berichteten am 22. Dezember, dass die fünf Neuankömmlinge inzwischen auf dem Atoll auf Nahrungssuche beobachtet wurden. Vier Paare aus der ersten Gruppe hatten bereits Reviere besetzt, Nester gebaut und Eier gelegt. Eine sich selbst erhaltende Population ist noch nicht nachgewiesen; das langfristige Ziel bleibt die Rückkehr nach Guam. Die Tiere werden weiterhin wissenschaftlich begleitet.",
+      "sources": [
+        {
+          "name": "Zoological Society of London – Bericht vom 22. Dezember",
+          "url": "https://www.zsl.org/news-and-events/news/wild-population-endangered-kingfisher-grows-14",
+          "type": "Primärquelle, Projektpartner"
+        },
+        {
+          "name": "National Aviary – Auswilderung und Beobachtungen",
+          "url": "https://www.aviary.org/news/five-more-guam-sihek-released-to-the-wild-at-palmyra-atoll/",
+          "type": "Ergänzende Primärquelle, Projektpartner"
+        },
+        {
+          "name": "The Nature Conservancy – Beobachtung der freigelassenen Vögel",
+          "url": "https://www.nature.org/en-us/newsroom/hi-5-more-sihek/",
+          "type": "Ergänzende Primärquelle, Projektpartner"
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-27",
       "revision": 1,
       "corrections": []
     }
