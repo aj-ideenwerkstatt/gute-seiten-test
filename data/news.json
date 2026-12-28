@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "Redaktionsprobe GUTE SEITEN",
-  "editionDate": "2026-12-27",
+  "editionDate": "2026-12-28",
   "status": "test-pilot",
   "notice": "Redaktionelle Testausgabe. Ausschließlich für das separate Testrepository freigegeben; keine Freigabe zur Übernahme in die eigentliche Webseite.",
   "articles": [
@@ -786,6 +786,147 @@
       "checkedAt": "2026-12-27",
       "editorialStatus": "pilot",
       "publishedAt": "2026-12-27",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-22-rodgau-wunschbaum-abschluss",
+      "region": "Gemeinde",
+      "location": "Rodgau",
+      "category": "Ehrenamt und soziales Engagement",
+      "eventDate": null,
+      "eventPeriod": "November und Dezember 2026",
+      "sourcePublished": "2026-12-22",
+      "title": "125 Weihnachtswünsche von Kindern wurden in Rodgau erfüllt",
+      "summary": "Bürgerinnen und Bürger beschenkten Kinder aus Familien mit begrenzten finanziellen Mitteln. Schulen und Kitas organisierten die Übergaben erstmals selbst.",
+      "body": "Die Stadt Rodgau hat am 22. Dezember Bilanz ihrer neunten Wunschbaumaktion gezogen: Insgesamt wurden 125 Kinderwünsche erfüllt. Im November konnten Menschen einen Wunsch von einem der beiden städtischen Wunschbäume übernehmen und ein Geschenk im Wert von bis zu 25 Euro beisteuern. Auch gut erhaltene gebrauchte Geschenke waren willkommen. In diesem Jahr wurde die Verteilung erstmals dezentral von den beteiligten Kindertagesstätten und Schulen übernommen. Den Abschluss bildete die Übergabe der letzten Geschenke an der Freiherr-vom-Stein-Schule. Die Aktion ist für dieses Jahr beendet.",
+      "sources": [
+        {
+          "name": "Stadt Rodgau – Abschlussbericht vom 22. Dezember",
+          "url": "https://www.rodgau.de/de/aktuelles/pressemeldungen/pressemeldungen-2026/pm-dezember-2026/wunschbaumaktion-erfuellt-125-kinderwuensche/",
+          "type": "Primärquelle, Kommune"
+        },
+        {
+          "name": "Stadt Rodgau – Informationen zur Aktion vom 24. November",
+          "url": "https://www.rodgau.de/de/aktuelles/pressemeldungen/pressemeldungen-2026/pm-november-2026/wunschbaumaktion-es-sind-noch-weihnachtswuensche-offen/",
+          "type": "Ergänzende Primärquelle"
+        }
+      ],
+      "checkedAt": "2026-12-28",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-28",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-23-hessen-vogelsberg-vereine-digitalisierung",
+      "region": "Bundesland",
+      "location": "Vogelsbergkreis",
+      "category": "Ehrenamt und soziales Engagement",
+      "eventDate": null,
+      "sourcePublished": "2026-12-23",
+      "title": "Drei Vogelsberger Vereine erhalten Geld für gemeinsame digitale Arbeitsmittel",
+      "summary": "Mit jeweils 2.500 Euro unterstützt das Land ein Blasorchester, eine Freiwillige Feuerwehr und einen Sportverein bei der Anschaffung eigener digitaler Geräte.",
+      "body": "Nach Angaben des Hessischen Digitalministeriums vom 23. Dezember erhalten drei ehrenamtliche Organisationen im Vogelsbergkreis zusammen 7.500 Euro aus Lotto-Sondermitteln. Das Blasorchester der Freiwilligen Feuerwehr Homberg (Ohm) will Tablets mit Notensoftware einsetzen. Die Freiwillige Feuerwehr Meiches plant Tablets, einen Drucker und ein System für Videobesprechungen. Die Sportvereinigung Hopfmannsfeld-Eichenrod nutzt die Förderung für vier Laptops zur Vereinsarbeit. Eigene Geräte können die Zusammenarbeit erleichtern und helfen, Vereinsdaten von privaten Geräten zu trennen. Die Förderung ist zugesagt; ob die Anschaffungen bereits abgeschlossen sind und wie viel Arbeit sie einsparen, geht aus der Mitteilung nicht hervor.",
+      "sources": [
+        {
+          "name": "Hessisches Ministerium für Digitalisierung und Innovation – Fördermeldung",
+          "url": "https://digitales.hessen.de/presse/vereine-erhalten-sondermittel-fuer-digitalisierung",
+          "type": "Primärquelle, Fördergeber"
+        }
+      ],
+      "checkedAt": "2026-12-28",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-28",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-17-de-mainz-robotikzentrum",
+      "region": "Deutschland",
+      "location": "Mainz",
+      "category": "Medizin und Gesundheit",
+      "eventDate": "2026-12-17",
+      "sourcePublished": "2026-12-22",
+      "title": "Mainzer Klinik stellt Operationsroboter sechs Fachbereichen gemeinsam zur Verfügung",
+      "summary": "Ein neues gemeinsames Zentrum bündelt vier robotisch unterstützte Operationssysteme. Mit der neueren Technik gelang in Mainz bereits ein erster Eingriff an den Herzkranzgefäßen.",
+      "body": "Die Universitätsmedizin Mainz berichtete am 22. Dezember, dass vier Operationsassistenzsysteme in einem gemeinsamen Zentrum für zunächst sechs medizinische Fachrichtungen bereitstehen. Auch die Aus- und Weiterbildung soll davon profitieren. Am 17. Dezember setzte das Herzchirurgieteam eines der neuen Systeme erstmals bei einer minimalinvasiven Bypassoperation ein. Nach Angaben der Klinik wurden zwei Bypässe angelegt; der Patient konnte am 21. Dezember entlassen werden. Die Geräte werden von den Operierenden gesteuert und ersetzen keine ärztliche Entscheidung. Ob und in welchem Umfang die neue Organisation Behandlungsergebnisse verbessert, lässt sich aus diesem einzelnen Eingriff noch nicht ableiten.",
+      "sources": [
+        {
+          "name": "Universitätsmedizin Mainz – Mitteilung vom 22. Dezember",
+          "url": "https://www.unimedizin-mainz.de/newsroom/neuigkeiten/aktuelle-meldungen/newsdetail/article/universitaetsmedizin-mainz-buendelt-robotische-chirurgie-in-einem-interdisziplinaeren-robotikzentrum.html",
+          "type": "Primärquelle, Klinik"
+        },
+        {
+          "name": "Antenne Mainz – Bericht vom 23. Dezember",
+          "url": "https://www.antenne-mainz.de/aktuell/universitaetsmedizin-mainz-eroeffnet-zentrum-fuer-roboterchirurgie/",
+          "type": "Ergänzende Berichterstattung"
+        }
+      ],
+      "checkedAt": "2026-12-28",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-28",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-23-europa-ukraine-medizintechnik-charkiw",
+      "region": "Europa",
+      "location": "Charkiw und Isjum / Ukraine",
+      "category": "Medizin und Gesundheit",
+      "eventDate": null,
+      "sourcePublished": "2026-12-23",
+      "title": "Vier medizinische Einrichtungen in der Ostukraine erhalten neue Ausstattung",
+      "summary": "Internationale Hilfe hat medizinische Geräte für Diagnostik, Behandlung und Rehabilitation geliefert und installiert. Das stärkt Versorgungseinrichtungen unter schwierigen Kriegsbedingungen.",
+      "body": "Die Vereinten Nationen meldeten am 23. Dezember den Abschluss einer Ausstattungslieferung an vier medizinische Einrichtungen in Charkiw und Isjum. Das Projekt des UN-Dienstes UNOPS wurde mit Mitteln des saudischen humanitären Hilfszentrums KSrelief finanziert und hatte ein Budget von über fünf Millionen US-Dollar. Zu den gelieferten Geräten zählen unter anderem Tomografen, Röntgentechnik, Laborgeräte und Beatmungsgeräte. Die Regionalverwaltung bestätigte am Folgetag die Ausstattung von drei Kliniken; zusätzlich nennt UNOPS das Rehabilitationszentrum in Charkiw und dokumentiert dort ein installiertes Röntgengerät. Laut UNOPS könnten künftig bis zu 220.000 Menschen jährlich vom Ausbau profitieren. Das ist eine Kapazitätsschätzung, keine bereits erreichte Patientenzahl. Die schwierige Lage der medizinischen Versorgung besteht fort.",
+      "sources": [
+        {
+          "name": "Vereinte Nationen in der Ukraine / UNOPS – Projektmeldung",
+          "url": "https://ukraine.un.org/en/328036-ksrelief-and-unops-modernize-healthcare-eastern-regions-ukraine",
+          "type": "Primärquelle, Projektträger"
+        },
+        {
+          "name": "Regionalverwaltung Charkiw – Bilanz vom 24. Dezember",
+          "url": "https://kharkivoda.gov.ua/news/138515",
+          "type": "Ergänzende Primärquelle"
+        }
+      ],
+      "checkedAt": "2026-12-28",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-28",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-15-welt-indien-wasseranschluesse",
+      "region": "Welt",
+      "location": "Indien",
+      "category": "Menschen und Gesellschaft",
+      "eventDate": "2026-12-15",
+      "sourcePublished": "2026-12-24",
+      "title": "Rund 160 Millionen ländliche Haushalte in Indien sind an Wasserleitungen angeschlossen",
+      "summary": "Neue Regierungsdaten zum Ausbau der Wasserversorgung zeigen eine deutliche Zunahme seit 2019. Die Zuverlässigkeit und Qualität des Wassers bleiben wichtige Aufgaben.",
+      "body": "Das indische Wasserministerium hat am 21. und 24. Dezember aktuelle Angaben zum Programm Jal Jeevan Mission veröffentlicht. Zum Stichtag 15. Dezember hatten demnach rund 160,1 Millionen der etwa 193,5 Millionen ländlichen Haushalte einen Wasseranschluss, knapp 83 Prozent. Zu Beginn des Programms 2019 waren es etwa 32,4 Millionen beziehungsweise rund 17 Prozent. Auch mehr als 935.000 Schulen wurden laut Bericht bis zum 21. Dezember mit Leitungswasseranschlüssen ausgestattet. Ein vorhandener Anschluss bedeutet jedoch nicht automatisch, dass jederzeit ausreichend sauberes Wasser fließt. In einer Stichprobenerhebung von 2024 erfüllten nur 76 Prozent der untersuchten Haushaltsanschlüsse gemeinsam die Kriterien Menge, Qualität und Regelmäßigkeit. Das Programm wurde bis Ende 2028 verlängert und soll künftig verstärkt den zuverlässigen Betrieb und die Wasserqualität sichern.",
+      "sources": [
+        {
+          "name": "Indisches Wasserministerium – Parlamentsantwort vom 24. Dezember",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354555&lang=1&reg=3",
+          "type": "Primärquelle, amtliche Daten"
+        },
+        {
+          "name": "Indisches Wasserministerium – Stand und Maßnahmen vom 21. Dezember",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352479&lang=1&reg=3",
+          "type": "Ergänzende Primärquelle"
+        },
+        {
+          "name": "Indisches Wasserministerium – Ergebnisse der Funktionsprüfung 2024",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238852&lang=2&reg=3",
+          "type": "Primärquelle, Stichprobenerhebung"
+        }
+      ],
+      "checkedAt": "2026-12-28",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-28",
       "revision": 1,
       "corrections": []
     }
