@@ -1,0 +1,3 @@
+# GUTE SEITEN – Version 4.1 (separate Vorschau)
+Diese Vorschau läuft bewusst in einem eigenen Unterverzeichnis des Testrepositorys. Die öffentliche bisherige Startseite verbleibt unverändert. Das Archiv unter `../data/news.json` ist die einzige redaktionelle Datenquelle; es wird nicht dupliziert und nicht verändert. Dot arbeitet nach neuer Freigabe weiterhin ausschließlich an dieser JSON-Datei.
+Die Vorschau ist mit noindex/nofollow markiert und keine reguläre Ausgabe. Impressum und Datenschutz sind Entwürfe. Der Service Worker gilt ausschließlich für die Vorschau, nicht für die bisherige Startseite. Vor einer Übernahme sind insbesondere Quellenqualität, Bedienung auf Safari/iOS, Datenschutz und rechtliche Pflichtangaben zu prüfen.
