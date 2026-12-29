@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "edition": "Redaktionsprobe GUTE SEITEN",
-  "editionDate": "2026-12-28",
+  "editionDate": "2026-12-29",
   "status": "test-pilot",
   "notice": "Redaktionelle Testausgabe. Ausschließlich für das separate Testrepository freigegeben; keine Freigabe zur Übernahme in die eigentliche Webseite.",
   "articles": [
@@ -927,6 +927,162 @@
       "checkedAt": "2026-12-28",
       "editorialStatus": "pilot",
       "publishedAt": "2026-12-28",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2027-01-04-hanau-scratch-ferienworkshop",
+      "region": "Gemeinde",
+      "location": "Hanau",
+      "category": "Bildung und Kultur",
+      "eventDate": "2027-01-04",
+      "eventPeriod": "4.–8. Januar 2027",
+      "sourcePublished": "2026-12-28",
+      "title": "Hanau bietet Kindern einen kostenlosen Einstieg ins Programmieren",
+      "summary": "In den Winterferien können Neun- bis Zwölfjährige im Kulturforum fünf Tage lang eigene digitale Geschichten und Spiele gestalten.",
+      "body": "Das Kulturforum Hanau hat am 28. Dezember auf einen kostenlosen Ferienkurs vom 4. bis 8. Januar 2027 aufmerksam gemacht. Im MakerSpace lernen Kinder zwischen neun und zwölf Jahren täglich von 9 bis 15.30 Uhr die Programmiersprache Scratch kennen. Dabei werden grafische Bausteine zusammengesetzt, statt Programmcode einzutippen. Die Kinder sollen eigene Spiele, Animationen und Geschichten entwickeln können; Vorkenntnisse sind nicht erforderlich. Auch ein kleiner Mittagssnack ist kostenlos. Das Kulturforum arbeitet dafür mit dem Medienzentrum und der Volkshochschule Hanau zusammen. Die Anmeldung ist erforderlich und gilt für alle fünf Tage; einzelne Tage können nicht gebucht werden. Der Kurs ist angekündigt und hat noch nicht stattgefunden.",
+      "sources": [
+        {
+          "name": "Stadt Hanau – Pressemitteilung vom 28. Dezember",
+          "url": "https://www.presse-service.de/data.aspx/static/1235359.html",
+          "type": "Primärquelle, Kommune"
+        },
+        {
+          "name": "Stadt Hanau – Veranstaltungsdetails und Anmeldung",
+          "url": "https://www.hanau.de/freizeit/veranstaltungskalender/veranstaltungen/188497.html",
+          "type": "Ergänzende Primärquelle"
+        }
+      ],
+      "checkedAt": "2026-12-29",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-29",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-01-hessen-ehrenamtscard-app",
+      "region": "Bundesland",
+      "location": "Hessen",
+      "category": "Ehrenamt und soziales Engagement",
+      "eventDate": "2026-12-01",
+      "sourcePublished": "2026-12-28",
+      "title": "Digitale Ehrenamtskarte erleichtert in vier hessischen Regionen den Zugang zu Vergünstigungen",
+      "summary": "Das Land hat am 28. Dezember über die neue App und den geplanten Ausbau im nächsten Jahr informiert. Die herkömmliche Karte bleibt gültig.",
+      "body": "In Frankfurt, im Landkreis Kassel, im Main-Kinzig-Kreis und im Wetteraukreis ist seit dem 1. Dezember die digitale Ehrenamtskarte verfügbar. Ehrenamtlich Engagierte können in diesen vier Pilotregionen die Karte per Smartphone beantragen, verlängern oder eine vorhandene Karte digital hinterlegen und teilnehmende Einrichtungen mit Vergünstigungen finden. In Hessen gibt es nach Angaben der Staatskanzlei rund 23.000 Karteninhaberinnen und Karteninhaber sowie mehr als 1.700 Vergünstigungen. Die App ist bislang nicht überall in Hessen nutzbar: Die schrittweise Ausweitung auf die übrigen Regionen ist für 2027 vorgesehen. Die physische Karte und die bisherigen Antragswege bleiben erhalten. Wie stark die App tatsächlich genutzt wird, wurde noch nicht beziffert.",
+      "sources": [
+        {
+          "name": "Hessische Staatskanzlei – Pressemitteilung vom 28. Dezember",
+          "url": "https://hessen.de/presse/ehrenamts-card-wird-digitalisiert",
+          "type": "Primärquelle, Landesregierung"
+        },
+        {
+          "name": "Dein Ehrenamt – Informationen zur Pilotphase",
+          "url": "https://www.deinehrenamt.de/ecard-app",
+          "type": "Primärquelle, Landesportal"
+        },
+        {
+          "name": "Landkreis Kassel – Einführung im Pilotkreis",
+          "url": "https://landkreiskassel.de/pressemitteilungen/dezember/ehrenamtskarte-app.php",
+          "type": "Ergänzende Primärquelle"
+        }
+      ],
+      "checkedAt": "2026-12-29",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-29",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-02-de-hannover-mitralklappenersatz",
+      "region": "Deutschland",
+      "location": "Hannover, Niedersachsen",
+      "category": "Medizin und Gesundheit",
+      "eventDate": "2026-12-02",
+      "sourcePublished": "2026-12-28",
+      "title": "Hannovers Medizinische Hochschule erweitert die Möglichkeiten beim Herzklappenersatz",
+      "summary": "Erstmals hat die MHH eine Mitralklappe mithilfe eines Katheters ersetzt. Für ausgewählte Patienten mit hohem Operationsrisiko entsteht eine zusätzliche Behandlungsoption.",
+      "body": "Am 28. Dezember berichtete die Medizinische Hochschule Hannover (MHH) über ihren ersten kathetergestützten Mitralklappenersatz am 2. Dezember. Die Mitralklappe trennt den linken Herzvorhof von der linken Herzkammer. Ist sie undicht, kann unter anderem Atemnot entstehen. Ein 81-jähriger Patient erhielt in Hannover eine neue Klappe über einen Zugang in der Leistenvene; eine Reparatur der alten Klappe war nicht möglich und eine offene Herzoperation wäre für ihn zu riskant gewesen. Laut Klinik konnte er nach wenigen Tagen nach Hause zurückkehren. Die MHH kann nun an allen vier Herzklappen einen kathetergestützten Ersatz anbieten. Das neue Angebot ergänzt bisherige Verfahren, bleibt aber ein komplexer Eingriff unter Vollnarkose. Ob es sich eignet, muss im Einzelfall ärztlich beurteilt werden; aus der ersten Behandlung lassen sich keine allgemeinen Aussagen über den langfristigen Erfolg ableiten.",
+      "sources": [
+        {
+          "name": "Medizinische Hochschule Hannover – Bericht vom 28. Dezember",
+          "url": "https://www.mhh.de/presse-news/mitralklappenersatz-ohne-op-implantiert",
+          "type": "Primärquelle, behandelnde Einrichtung"
+        },
+        {
+          "name": "Informationsdienst Wissenschaft – Pressemitteilung der MHH",
+          "url": "https://idw-online.de/de/news883192",
+          "type": "Ergänzende Primärquelle"
+        }
+      ],
+      "checkedAt": "2026-12-29",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-29",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-28-europa-iride-nimbus-erdbeobachtung",
+      "region": "Europa",
+      "location": "Italien / europäisches Raumfahrtprogramm",
+      "category": "Wissenschaft und Forschung",
+      "eventDate": "2026-12-28",
+      "sourcePublished": "2026-12-28",
+      "title": "Sechs neue Satelliten erweitern Italiens Möglichkeiten zur Erdbeobachtung",
+      "summary": "Das von der Europäischen Weltraumorganisation koordinierte IRIDE-Programm hat seine ersten sechs Radarsatelliten ins All gebracht. Sie sollen auch den Katastrophenschutz unterstützen.",
+      "body": "Am 28. Dezember wurden sechs Satelliten der Nimbus-SAR-Reihe für das italienische Erdbeobachtungsprogramm IRIDE erfolgreich in eine Erdumlaufbahn gebracht. Nach Angaben der Europäischen Weltraumorganisation ESA umfasst IRIDE damit 45 Satelliten unterschiedlicher Art. Die neuen Radarsatelliten sollen künftig Veränderungen der Erdoberfläche erfassen und beispielsweise helfen, Überschwemmungsgebiete zu kartieren und instabile Böden zu beobachten. Italien entwickelt das Programm mit Unterstützung der ESA und EU-Finanzierung. Die italienische Raumfahrtagentur ASI meldete nach der Trennung der Satelliten den Empfang des ersten Signals. Bevor die neuen Satelliten regulär Daten für die vorgesehenen Anwendungen liefern können, müssen sie jedoch geprüft und in Betrieb genommen werden.",
+      "sources": [
+        {
+          "name": "Europäische Weltraumorganisation ESA – Startbericht",
+          "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+          "type": "Primärquelle, Programmkoordination"
+        },
+        {
+          "name": "Italienische Raumfahrtagentur ASI – Bericht zum Satellitenstart",
+          "url": "https://www.asi.it/2026/12/iride-lanciati-i-primi-sei-satelliti-radar-nimbus-con-vega-c/",
+          "type": "Primärquelle, Projektträger"
+        },
+        {
+          "name": "Reuters – Meldung vom 28. Dezember",
+          "url": "https://it.investing.com/news/stock-market-news/avio-lancio-satelliti-nimbus-sar-con-vega-c-avvenuto-con-successo-3699258",
+          "type": "Ergänzende Nachrichtenquelle"
+        }
+      ],
+      "checkedAt": "2026-12-29",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-29",
+      "revision": 1,
+      "corrections": []
+    },
+    {
+      "id": "gs-2026-12-28-welt-vietnam-kon-ka-kinh-auswilderung",
+      "region": "Welt",
+      "location": "Kon-Ka-Kinh-Nationalpark, Vietnam",
+      "category": "Tierschutz",
+      "eventDate": "2026-12-28",
+      "sourcePublished": "2026-12-28",
+      "title": "Vietnam bringt 21 gerettete Wildtiere zurück in den Wald",
+      "summary": "Im Nationalpark Kon Ka Kinh wurden 20 Schildkröten und ein Plumplori nach ihrer Versorgung wieder freigelassen.",
+      "body": "Am 28. Dezember hat das Wildtier-Rettungszentrum des Kon-Ka-Kinh-Nationalparks in der vietnamesischen Provinz Gia Lai gemeinsam mit der Forstaufsicht und lokalen Behörden 21 Tiere aus sieben geschützten Arten in die Natur entlassen. Darunter waren 20 Schildkröten mehrerer Arten und ein Zwergplumplori. Das Rettungszentrum hatte die Tiere aufgenommen und versorgt, bis sie sich gesundheitlich erholt hatten. Vor der Freilassung überprüften Fachleute, ob die Tiere selbstständig in der Natur leben können. Drei vietnamesische Medien berichteten übereinstimmend vom Ereignis; die Zeitung Nhân Dân berichtete auch direkt vom Ort der Freilassung und zitierte den stellvertretenden Leiter des Zentrums. Das Zentrum will die weitere Anpassung der Tiere beobachten. Die Freilassung ist ein konkreter Schritt im Artenschutz, sagt aber noch nichts darüber aus, ob sich die Wildbestände dauerhaft erholen.",
+      "sources": [
+        {
+          "name": "Nhân Dân – Vor-Ort-Bericht mit Aussagen des Rettungszentrums",
+          "url": "https://nq57.nhandan.vn/gia-lai-tha-thanh-cong-21-ca-the-dong-vat-rung-quy-hiem-ve-moi-truong-tu-nhien-post1013790.html",
+          "type": "Originalberichterstattung mit direkter Auskunft"
+        },
+        {
+          "name": "Báo Gia Lai – Regionaler Bericht zur Freilassung",
+          "url": "https://baogialai.com.vn/tha-21-ca-the-dong-vat-rung-quy-hiem-ve-moi-truong-tu-nhien-post610123.html",
+          "type": "Ergänzende Originalberichterstattung"
+        },
+        {
+          "name": "Tuổi Trẻ – Bericht mit Angabe des Rettungszentrums",
+          "url": "https://tuoitre.vn/tha-21-con-rua-nui-va-cu-li-quy-hiem-ve-tu-nhien-100261228143015556.htm",
+          "type": "Ergänzende Nachrichtenquelle"
+        }
+      ],
+      "checkedAt": "2026-12-29",
+      "editorialStatus": "pilot",
+      "publishedAt": "2026-12-29",
       "revision": 1,
       "corrections": []
     }
